@@ -1,15 +1,24 @@
 {
- "updated": "2026-12-29T14:09+06:00",
- "updated_bn": "মঙ্গলবার, ২৯ ডিসেম্বর ২০২৬",
+ "updated": "2026-12-30T10:03+06:00",
+ "updated_bn": "বুধবার, ৩০ ডিসেম্বর ২০২৬",
  "note": "প্রতিটি তথ্য মূল সরকারি নোটিশের সাথে মিলিয়ে যাচাই করা",
  "items": [
   {
-   "subject": "উপসহকারী প্রকৌশলী (সিভিল) মৌখিক পুনঃনির্ধারণ",
-   "details": "২৮ ডিসে. সকাল ১০টা; ১০ম গ্রেড, ০৩ জন (রেজি. ০০১১৫৩, ৫০০২১৭, ৪০০১৯৯)",
-   "urgent": true,
-   "date": "2026-12-27",
-   "added": "2026-12-29",
-   "link": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/a59742f5-ec8d-430b-9c16-8e010dbc4530.pdf",
+   "subject": "৫২তম বিসিএস (বিশেষ) আবেদন নির্দেশনা",
+   "details": "ফি ২০৫ টাকা (প্রতিবন্ধী/নৃ-গোষ্ঠী/তৃতীয় লিঙ্গ ৫৫), এসএমএস ১৬২২২; প্রশাসন ও পুলিশ ক্যাডার; bpsc.teletalk.com.bd",
+   "urgent": false,
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "link": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/c2124fd7-7c2f-4b65-bed7-44ec6b8bf2f9.pdf",
+   "source": "পিএসসি (বিসিএস)"
+  },
+  {
+   "subject": "সহকারী পরিবার পরিকল্পনা কর্মকর্তা (১০ম গ্রেড)",
+   "details": "সংরক্ষিত প্যানেল থেকে ২৪ জন সাময়িক মনোনীত; রিট ১০৯৮/২০২৫ রায় বাস্তবায়ন; bpsc.gov.bd",
+   "urgent": false,
+   "date": "2026-12-29",
+   "added": "2026-12-30",
+   "link": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/eaff68f9-e6e3-4fa2-b3c2-f52193931f7b.pdf",
    "source": "পিএসসি (নন-ক্যাডার)"
   },
   {
@@ -20,6 +29,15 @@
    "added": "2026-12-29",
    "link": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/521c111d-0b0a-43d8-8491-eb0190dc9896.pdf",
    "source": "পিএসসি (বিসিএস)"
+  },
+  {
+   "subject": "উপসহকারী প্রকৌশলী (সিভিল) মৌখিক পুনঃনির্ধারণ",
+   "details": "২৮ ডিসে. সকাল ১০টা; ১০ম গ্রেড, ০৩ জন (রেজি. ০০১১৫৩, ৫০০২১৭, ৪০০১৯৯)",
+   "urgent": true,
+   "date": "2026-12-27",
+   "added": "2026-12-29",
+   "link": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/a59742f5-ec8d-430b-9c16-8e010dbc4530.pdf",
+   "source": "পিএসসি (নন-ক্যাডার)"
   },
   {
    "subject": "পিএসসি সচিবালয় অপেক্ষমান তালিকার ফল",
